@@ -55,7 +55,7 @@ This project showcases four capabilities. Meta models power its main agentic rea
 >
 > 🎞️ [Open the standalone Aidon intro deck](demo/assets/index.html)
 > 
->▶️ [Watch the 3-minute demo on YouTube — coming soon](https://www.youtube.com/watch?v=AsgdLZCFJig)
+>▶️ [Watch the 3-minute demo on YouTube](https://www.youtube.com/watch?v=AsgdLZCFJig)
 >
 ><!-- TODO: replace YOUR_VIDEO_ID with the real YouTube video ID after uploading -->
 
